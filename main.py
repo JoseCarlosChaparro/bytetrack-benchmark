@@ -129,10 +129,10 @@ def modo_webcam(model_path: str, conf_threshold: float = 0.5):
             frame_with_tracks = frame.copy()
 
             for track in result['tracks']:
-                bbox = track['bbox']
+                bbox = track['box']
                 track_id = track['track_id']
                 class_name = track['class_name']
-                conf = track['confidence']
+                conf = track['score']
 
                 # Dibujar bbox
                 x1, y1, x2, y2 = map(int, bbox)
@@ -232,10 +232,10 @@ def modo_video(video_path: str, model_path: str, output_path: str = None,
                 frame_with_tracks = frame.copy()
 
                 for track in result['tracks']:
-                    bbox = track['bbox']
+                    bbox = track['box']
                     track_id = track['track_id']
                     class_name = track['class_name']
-                    conf = track['confidence']
+                    conf = track['score']
 
                     # Dibujar bbox
                     x1, y1, x2, y2 = map(int, bbox)

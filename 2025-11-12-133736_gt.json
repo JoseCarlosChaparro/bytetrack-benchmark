@@ -1,0 +1,1644 @@
+{
+  "video_info": {
+    "path": "2025-11-12-133736.webm",
+    "total_frames": 114,
+    "fps": 30
+  },
+  "frames": [
+    {
+      "frame_id": 0,
+      "annotations": [
+        {
+          "box": [
+            7,
+            204,
+            76,
+            325
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 1,
+      "annotations": [
+        {
+          "box": [
+            6,
+            207,
+            75,
+            327
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 2,
+      "annotations": [
+        {
+          "box": [
+            6,
+            205,
+            77,
+            330
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 3,
+      "annotations": [
+        {
+          "box": [
+            5,
+            206,
+            76,
+            330
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 4,
+      "annotations": [
+        {
+          "box": [
+            6,
+            205,
+            76,
+            332
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 5,
+      "annotations": [
+        {
+          "box": [
+            4,
+            204,
+            78,
+            329
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 6,
+      "annotations": [
+        {
+          "box": [
+            9,
+            205,
+            77,
+            327
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 7,
+      "annotations": [
+        {
+          "box": [
+            8,
+            206,
+            81,
+            329
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 8,
+      "annotations": [
+        {
+          "box": [
+            10,
+            206,
+            78,
+            327
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 9,
+      "annotations": [
+        {
+          "box": [
+            10,
+            204,
+            79,
+            327
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 10,
+      "annotations": [
+        {
+          "box": [
+            12,
+            204,
+            80,
+            326
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 11,
+      "annotations": [
+        {
+          "box": [
+            11,
+            204,
+            82,
+            324
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 12,
+      "annotations": [
+        {
+          "box": [
+            12,
+            202,
+            87,
+            326
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 13,
+      "annotations": [
+        {
+          "box": [
+            17,
+            203,
+            86,
+            327
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 14,
+      "annotations": [
+        {
+          "box": [
+            15,
+            202,
+            86,
+            323
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 15,
+      "annotations": [
+        {
+          "box": [
+            17,
+            201,
+            89,
+            323
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 16,
+      "annotations": [
+        {
+          "box": [
+            19,
+            200,
+            91,
+            325
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 17,
+      "annotations": [
+        {
+          "box": [
+            21,
+            199,
+            90,
+            322
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 18,
+      "annotations": [
+        {
+          "box": [
+            20,
+            195,
+            92,
+            323
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 19,
+      "annotations": [
+        {
+          "box": [
+            24,
+            198,
+            92,
+            321
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 20,
+      "annotations": [
+        {
+          "box": [
+            26,
+            198,
+            95,
+            320
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 21,
+      "annotations": [
+        {
+          "box": [
+            28,
+            200,
+            94,
+            320
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 22,
+      "annotations": [
+        {
+          "box": [
+            25,
+            198,
+            95,
+            321
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 23,
+      "annotations": [
+        {
+          "box": [
+            29,
+            200,
+            97,
+            321
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 24,
+      "annotations": [
+        {
+          "box": [
+            29,
+            198,
+            97,
+            320
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 25,
+      "annotations": [
+        {
+          "box": [
+            26,
+            193,
+            99,
+            321
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 26,
+      "annotations": [
+        {
+          "box": [
+            30,
+            197,
+            100,
+            319
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 27,
+      "annotations": [
+        {
+          "box": [
+            25,
+            194,
+            103,
+            318
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 28,
+      "annotations": [
+        {
+          "box": [
+            28,
+            196,
+            104,
+            319
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 29,
+      "annotations": [
+        {
+          "box": [
+            34,
+            197,
+            106,
+            320
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 30,
+      "annotations": [
+        {
+          "box": [
+            39,
+            198,
+            107,
+            322
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 31,
+      "annotations": [
+        {
+          "box": [
+            39,
+            195,
+            109,
+            322
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 32,
+      "annotations": [
+        {
+          "box": [
+            40,
+            199,
+            112,
+            323
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 33,
+      "annotations": [
+        {
+          "box": [
+            42,
+            200,
+            116,
+            324
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 34,
+      "annotations": [
+        {
+          "box": [
+            48,
+            202,
+            117,
+            325
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 35,
+      "annotations": [
+        {
+          "box": [
+            50,
+            204,
+            122,
+            327
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 36,
+      "annotations": [
+        {
+          "box": [
+            54,
+            202,
+            125,
+            330
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 37,
+      "annotations": [
+        {
+          "box": [
+            54,
+            205,
+            129,
+            330
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 38,
+      "annotations": [
+        {
+          "box": [
+            58,
+            209,
+            135,
+            336
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 39,
+      "annotations": [
+        {
+          "box": [
+            65,
+            211,
+            136,
+            338
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 40,
+      "annotations": [
+        {
+          "box": [
+            70,
+            214,
+            139,
+            339
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 41,
+      "annotations": [
+        {
+          "box": [
+            75,
+            216,
+            146,
+            343
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 42,
+      "annotations": [
+        {
+          "box": [
+            80,
+            218,
+            151,
+            346
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 43,
+      "annotations": [
+        {
+          "box": [
+            83,
+            217,
+            158,
+            346
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 44,
+      "annotations": [
+        {
+          "box": [
+            91,
+            218,
+            167,
+            350
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 45,
+      "annotations": [
+        {
+          "box": [
+            100,
+            219,
+            171,
+            352
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 46,
+      "annotations": [
+        {
+          "box": [
+            104,
+            219,
+            179,
+            355
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 47,
+      "annotations": [
+        {
+          "box": [
+            107,
+            221,
+            187,
+            359
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 48,
+      "annotations": [
+        {
+          "box": [
+            117,
+            222,
+            189,
+            357
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 49,
+      "annotations": [
+        {
+          "box": [
+            123,
+            222,
+            195,
+            358
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 50,
+      "annotations": [
+        {
+          "box": [
+            126,
+            221,
+            202,
+            362
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 51,
+      "annotations": [
+        {
+          "box": [
+            132,
+            221,
+            208,
+            360
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 52,
+      "annotations": [
+        {
+          "box": [
+            141,
+            219,
+            212,
+            362
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 53,
+      "annotations": [
+        {
+          "box": [
+            142,
+            220,
+            222,
+            364
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 54,
+      "annotations": [
+        {
+          "box": [
+            154,
+            222,
+            229,
+            366
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 55,
+      "annotations": [
+        {
+          "box": [
+            157,
+            220,
+            237,
+            365
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 56,
+      "annotations": [
+        {
+          "box": [
+            167,
+            221,
+            246,
+            367
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 57,
+      "annotations": [
+        {
+          "box": [
+            174,
+            221,
+            253,
+            368
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 58,
+      "annotations": [
+        {
+          "box": [
+            183,
+            223,
+            264,
+            368
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 59,
+      "annotations": [
+        {
+          "box": [
+            195,
+            225,
+            271,
+            368
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 60,
+      "annotations": [
+        {
+          "box": [
+            199,
+            224,
+            285,
+            371
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 61,
+      "annotations": [
+        {
+          "box": [
+            211,
+            225,
+            296,
+            373
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 62,
+      "annotations": [
+        {
+          "box": [
+            222,
+            229,
+            306,
+            374
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 63,
+      "annotations": [
+        {
+          "box": [
+            230,
+            230,
+            317,
+            376
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 64,
+      "annotations": [
+        {
+          "box": [
+            245,
+            233,
+            333,
+            377
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 65,
+      "annotations": [
+        {
+          "box": [
+            255,
+            230,
+            339,
+            377
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 66,
+      "annotations": [
+        {
+          "box": [
+            268,
+            234,
+            351,
+            380
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 67,
+      "annotations": [
+        {
+          "box": [
+            274,
+            230,
+            363,
+            381
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 68,
+      "annotations": [
+        {
+          "box": [
+            287,
+            234,
+            370,
+            381
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 69,
+      "annotations": [
+        {
+          "box": [
+            297,
+            232,
+            382,
+            381
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 70,
+      "annotations": [
+        {
+          "box": [
+            305,
+            231,
+            391,
+            381
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 71,
+      "annotations": [
+        {
+          "box": [
+            314,
+            231,
+            402,
+            380
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 72,
+      "annotations": [
+        {
+          "box": [
+            328,
+            233,
+            407,
+            376
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 73,
+      "annotations": [
+        {
+          "box": [
+            332,
+            228,
+            418,
+            377
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 74,
+      "annotations": [
+        {
+          "box": [
+            341,
+            231,
+            425,
+            371
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 75,
+      "annotations": [
+        {
+          "box": [
+            352,
+            231,
+            430,
+            369
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 76,
+      "annotations": [
+        {
+          "box": [
+            361,
+            234,
+            444,
+            370
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 77,
+      "annotations": [
+        {
+          "box": [
+            369,
+            231,
+            454,
+            373
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 78,
+      "annotations": [
+        {
+          "box": [
+            375,
+            231,
+            460,
+            366
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 79,
+      "annotations": [
+        {
+          "box": [
+            385,
+            231,
+            470,
+            365
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 80,
+      "annotations": [
+        {
+          "box": [
+            394,
+            229,
+            480,
+            364
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 81,
+      "annotations": [
+        {
+          "box": [
+            402,
+            233,
+            493,
+            362
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 82,
+      "annotations": [
+        {
+          "box": [
+            414,
+            233,
+            500,
+            362
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 83,
+      "annotations": [
+        {
+          "box": [
+            422,
+            234,
+            510,
+            364
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 84,
+      "annotations": [
+        {
+          "box": [
+            430,
+            232,
+            519,
+            366
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 85,
+      "annotations": [
+        {
+          "box": [
+            444,
+            230,
+            530,
+            362
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 86,
+      "annotations": [
+        {
+          "box": [
+            452,
+            233,
+            541,
+            361
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 87,
+      "annotations": [
+        {
+          "box": [
+            464,
+            235,
+            551,
+            362
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 88,
+      "annotations": [
+        {
+          "box": [
+            474,
+            230,
+            561,
+            363
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 89,
+      "annotations": [
+        {
+          "box": [
+            483,
+            235,
+            569,
+            369
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 90,
+      "annotations": [
+        {
+          "box": [
+            496,
+            231,
+            580,
+            363
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 91,
+      "annotations": [
+        {
+          "box": [
+            501,
+            230,
+            588,
+            361
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 92,
+      "annotations": [
+        {
+          "box": [
+            510,
+            233,
+            599,
+            361
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 93,
+      "annotations": [
+        {
+          "box": [
+            518,
+            234,
+            606,
+            377
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 94,
+      "annotations": [
+        {
+          "box": [
+            527,
+            233,
+            614,
+            378
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 95,
+      "annotations": [
+        {
+          "box": [
+            532,
+            231,
+            624,
+            383
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 96,
+      "annotations": [
+        {
+          "box": [
+            540,
+            233,
+            630,
+            379
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 97,
+      "annotations": [
+        {
+          "box": [
+            545,
+            232,
+            635,
+            381
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 98,
+      "annotations": [
+        {
+          "box": [
+            551,
+            231,
+            640,
+            385
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 99,
+      "annotations": [
+        {
+          "box": [
+            555,
+            230,
+            638,
+            383
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 100,
+      "annotations": [
+        {
+          "box": [
+            559,
+            230,
+            640,
+            373
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 101,
+      "annotations": [
+        {
+          "box": [
+            570,
+            232,
+            638,
+            380
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 102,
+      "annotations": [
+        {
+          "box": [
+            572,
+            227,
+            639,
+            382
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 103,
+      "annotations": [
+        {
+          "box": [
+            576,
+            228,
+            638,
+            381
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 104,
+      "annotations": [
+        {
+          "box": [
+            582,
+            226,
+            637,
+            379
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 105,
+      "annotations": [
+        {
+          "box": [
+            588,
+            228,
+            637,
+            381
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 106,
+      "annotations": [
+        {
+          "box": [
+            593,
+            229,
+            638,
+            382
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 107,
+      "annotations": [
+        {
+          "box": [
+            600,
+            229,
+            637,
+            382
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    },
+    {
+      "frame_id": 108,
+      "annotations": [
+        {
+          "box": [
+            603,
+            228,
+            637,
+            383
+          ],
+          "track_id": 1,
+          "class_id": 0
+        }
+      ]
+    }
+  ]
+}
