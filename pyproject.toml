@@ -1,7 +1,22 @@
 [project]
 name = "bytetracker-guide"
 version = "0.1.0"
-description = "Add your description here"
+description = "Educational guide for object detection and tracking in smart coolers using YOLO and ByteTrack"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "ultralytics>=8.0.0",
+    "opencv-python>=4.8.0",
+    "numpy>=1.24.0",
+    "scipy>=1.11.0",
+    "lap>=0.4.0",
+    "matplotlib>=3.7.0",
+]
+
+[project.optional-dependencies]
+eval = [
+    "motmetrics>=1.4.0",
+]
+dev = [
+    "pytest>=7.4.0",
+]
